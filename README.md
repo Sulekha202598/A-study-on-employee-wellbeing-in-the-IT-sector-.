@@ -102,6 +102,7 @@ Employee Wellbeing, IT Sector, Work-Life Balance, Job Satisfaction, Employee Eng
 ## Industrial Visit – Singapore Beverages & Private Limited
 As part of our academic field visit, I had the opportunity to visit Singapore Beverages & Private Limited and gain practical exposure to the beverage manufacturing industry.
 During the visit, I:
+
 Observed the beverage manufacturing and soft drink production processes from a practical perspective.
 Learned about different stages involved in production, quality control, packaging, and distribution.
 Gained insights into workplace safety measures followed within the organization.
@@ -111,4 +112,38 @@ Interacted with the organizational environment and gained valuable practical ind
 Identified certain HR and workplace practices and developed practical recommendations based on my observations.
 
 Key Learning
+
 This industrial visit helped me bridge the gap between classroom learning and real-world organizational practices. It provided valuable insights into beverage manufacturing, employee management, workplace safety, and HR operations.
+
+
+## Industrial Visit – Simulbari Tea Estate
+As part of our academic field visit, I had the opportunity to visit Simulbari Tea Estate and gain valuable practical exposure to the tea plantation and manufacturing industry.
+During the visit, I:
+
+Observed the complete tea manufacturing process, starting from tea leaf collection to final packaging.
+Learned about the different stages of tea processing, manufacturing, quality control, and packaging.
+Gained insights into the employee welfare facilities provided to workers and understood how these facilities support employee well-being.
+Interacted with the management and learned about various HR practices and workforce management in a tea estate.
+Identified certain limitations in HR practices and worker facilities through practical observation.
+Developed an understanding of the challenges involved in managing plantation workers and maintaining workplace facilities.
+Gained practical knowledge about the Plantation Labour Act, 1951, and its relevance to plantation workers and employee welfare.
+Connected my theoretical knowledge of Human Resource Management and labour welfare with real-world practices.
+
+ Key Learning
+This industrial visit provided me with a practical understanding of tea plantation operations, manufacturing processes, labour welfare, HR practices, and workplace challenges. The experience helped me understand how HR concepts and labour laws are applied in a real industrial environment.
+
+
+## Community Engagement Project
+
+As part of our Community Engagement Project, I actively participated in various social and environmental initiatives aimed at creating a cleaner, healthier, and more sustainable community.
+
+During the project, I:
+
+Participated in campus cleaning activities to promote cleanliness and maintain a healthy environment.
+Contributed to tree plantation and tree-care activities, supporting environmental sustainability and creating awareness about the importance of green spaces.
+Participated in feeding street animals as part of a community welfare initiative.
+Developed a stronger sense of social responsibility, teamwork, and community participation through these activities.
+Learned how small individual efforts can contribute to environmental protection and community well-being.
+
+Key Learning
+This project helped me understand the importance of social responsibility, environmental sustainability, teamwork, and community welfare. It also gave me an opportunity to contribute positively to society while developing practical skills such as teamwork, communication, leadership, and responsibility.
