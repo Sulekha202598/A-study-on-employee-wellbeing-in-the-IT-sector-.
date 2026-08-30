@@ -97,3 +97,18 @@ By improving work-life balance, providing management support, reducing unnecessa
 Keywords
 
 Employee Wellbeing, IT Sector, Work-Life Balance, Job Satisfaction, Employee Engagement, Workplace Environment, Workload, Human Resource Management
+
+
+## Industrial Visit – Singapore Beverages & Private Limited
+As part of our academic field visit, I had the opportunity to visit Singapore Beverages & Private Limited and gain practical exposure to the beverage manufacturing industry.
+During the visit, I:
+Observed the beverage manufacturing and soft drink production processes from a practical perspective.
+Learned about different stages involved in production, quality control, packaging, and distribution.
+Gained insights into workplace safety measures followed within the organization.
+Studied the organization's HR practices, employee management, and workplace policies.
+Understood how theoretical concepts related to Human Resource Management and industrial operations are implemented in a real workplace.
+Interacted with the organizational environment and gained valuable practical industry exposure.
+Identified certain HR and workplace practices and developed practical recommendations based on my observations.
+
+Key Learning
+This industrial visit helped me bridge the gap between classroom learning and real-world organizational practices. It provided valuable insights into beverage manufacturing, employee management, workplace safety, and HR operations.
